@@ -30,7 +30,7 @@ const PinDefMap<Pin> Pins1 = {
 		{ Pin::TFT_Rst,   27 },
 
 		{ Pin::I2C_Sda,   23 },
-		{ Pin::I2C_Sda,   22 },
+		{ Pin::I2C_Scl,   22 },
 };
 
 const PinDefMap<Pin> Pins2 = {
